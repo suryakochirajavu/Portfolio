@@ -1,10 +1,142 @@
 {
- "identity":{"name":"APE STUDIO","logo":"logo.svg","blue":"#004aff","paper":"#ffffff","ink":"#111111","title":"APE Studio — Cinematic advertising in Kerala","description":"An independent film studio in Trivandrum creating commercials, product films and branded stories."},
- "home":{"availability":"Available for new projects","location":"Trivandrum, IN","headline":"Evolve beyond ordinary.","intro":"We make cinematic ads and brand films that tell human stories.","primary":"Start a project","subtitle":"Tell us about your idea","secondary":"See the work","menu":"Menu"},
- "studio":{"label":"Studio","heading":"Three people. One film crew.","body":"We’re an independent advertising studio in Trivandrum, Kerala. Our director, cinematographer and storyboard artist work together from the first sketch to the final colour grade."},
- "process":{"label":"How it works","heading":"From brief to final cut.","items":[{"title":"The brief","body":"Tell us who the film is for, where it will play and what you want people to feel."},{"title":"Concept & storyboard","body":"We pitch the story, sketch the frames and agree on the budget and schedule with you."},{"title":"Production","body":"We plan the location, cast and light, then shoot the film."},{"title":"Edit & sound","body":"We shape the cut around the performances, build the soundtrack and grade the colour."},{"title":"Delivery","body":"After your review, we export the approved film in the formats you need."}]},
- "work":{"label":"Selected work","heading":"In the frame.","items":[{"title":"VÉLOR","type":"Perfume · Concept film","body":"A study in glass and light. A fine line of blue traces the bottle against a dark background, revealing its silhouette before the label comes into focus.","image":"velor.png","video":""}]},
- "services":{"label":"Services","heading":"What we make.","items":[{"title":"Commercials","body":"Story-led ads for product launches and campaigns."},{"title":"Product films","body":"Close-up work with light, movement and texture for food, fragrance and lifestyle brands."},{"title":"Social cuts","body":"Vertical edits with opening shots, pacing and sound designed for Reels and Shorts."}]},
- "faq":{"label":"FAQ","heading":"Before we shoot.","items":[{"title":"How much does a film cost?","body":"We quote per project. Send us the idea, duration, locations and delivery formats so we can estimate production and editing."},{"title":"Do I need a finished script?","body":"No. A product, a rough idea and a sense of your audience are enough to start."},{"title":"Can I get vertical and landscape versions?","body":"Yes. Let us know before the shoot so we can frame the action for both."}]},
- "contact":{"label":"Contact","heading":"Start a project.","email":"theapeads@gmail.com","instagram":"","prompt":"Tell us about the brand, the film you have in mind and your deadline.","copy":"Copy project brief","back":"Back to top"}
+  "identity": {
+    "name": "APE STUDIO",
+    "logo": "logo.svg",
+    "blue": "#004aff",
+    "paper": "#ffffff",
+    "ink": "#111111",
+    "title": "APE Studio — Cinematic advertising in Kerala",
+    "description": "An independent film studio in Trivandrum creating commercials, product films and branded stories.",
+    "theme": "System",
+    "darkPaper": "#101114",
+    "darkInk": "#f7f8fa",
+    "darkBlue": "#598aff",
+    "introEnabled": true,
+    "displayName": "APE STUDIO",
+    "workColor": "#101114",
+    "footerColor": "#004aff",
+    "scrollBlur": true,
+    "headingSize": "100",
+    "typeface": "Articulat",
+    "rounding": "16"
+  },
+  "home": {
+    "availability": "Available for new projects",
+    "location": "Trivandrum, IN",
+    "headline": "Evolve beyond ordinary.",
+    "intro": "We make cinematic ads and brand films that tell human stories.",
+    "primary": "Start a project",
+    "subtitle": "Tell us about your idea",
+    "secondary": "See the work",
+    "menu": "Menu",
+    "backgroundLogo": "mark.svg",
+    "logoStyle": "Interactive dots",
+    "logoScale": "100",
+    "dotSize": "100",
+    "showClock": true,
+    "showGrid": true,
+    "close": "Close",
+    "showAvailability": true,
+    "showLocation": true
+  },
+  "studio": {
+    "label": "Studio",
+    "heading": "Three people. One film crew.",
+    "body": "We’re an independent advertising studio in Trivandrum, Kerala. Our director, cinematographer and storyboard artist work together from the first sketch to the final colour grade."
+  },
+  "process": {
+    "label": "How it works",
+    "heading": "From brief to final cut.",
+    "items": [
+      {
+        "title": "The brief",
+        "body": "Tell us who the film is for, where it will play and what you want people to feel."
+      },
+      {
+        "title": "Concept & storyboard",
+        "body": "We pitch the story, sketch the frames and agree on the budget and schedule with you."
+      },
+      {
+        "title": "Production",
+        "body": "We plan the location, cast and light, then shoot the film."
+      },
+      {
+        "title": "Edit & sound",
+        "body": "We shape the cut around the performances, build the soundtrack and grade the colour."
+      },
+      {
+        "title": "Delivery",
+        "body": "After your review, we export the approved film in the formats you need."
+      }
+    ]
+  },
+  "work": {
+    "label": "Selected work",
+    "heading": "In the frame.",
+    "items": [
+      {
+        "title": "VÉLOR",
+        "type": "Perfume · Concept film",
+        "body": "A study in glass and light. A fine line of blue traces the bottle against a dark background, revealing its silhouette before the label comes into focus.",
+        "image": "velor.png",
+        "video": "",
+        "gallery": [],
+        "hidden": false,
+        "website": "",
+        "credit": ""
+      }
+    ],
+    "view": "View project",
+    "layout": "Feature",
+    "visit": "Visit website"
+  },
+  "services": {
+    "label": "Services",
+    "heading": "What we make.",
+    "items": [
+      {
+        "title": "Commercials",
+        "body": "Story-led ads for product launches and campaigns."
+      },
+      {
+        "title": "Product films",
+        "body": "Close-up work with light, movement and texture for food, fragrance and lifestyle brands."
+      },
+      {
+        "title": "Social cuts",
+        "body": "Vertical edits with opening shots, pacing and sound designed for Reels and Shorts."
+      }
+    ]
+  },
+  "faq": {
+    "label": "FAQ",
+    "heading": "Before we shoot.",
+    "items": [
+      {
+        "title": "How much does a film cost?",
+        "body": "We quote per project. Send us the idea, duration, locations and delivery formats so we can estimate production and editing."
+      },
+      {
+        "title": "Do I need a finished script?",
+        "body": "No. A product, a rough idea and a sense of your audience are enough to start."
+      },
+      {
+        "title": "Can I get vertical and landscape versions?",
+        "body": "Yes. Let us know before the shoot so we can frame the action for both."
+      }
+    ]
+  },
+  "contact": {
+    "label": "Contact",
+    "heading": "Start a project.",
+    "email": "theapeads@gmail.com",
+    "instagram": "https://www.instagram.com/the_ape_ads/",
+    "prompt": "Tell us about the brand, the film you have in mind and your deadline.",
+    "copy": "Copy project brief",
+    "back": "Back to top",
+    "links": [],
+    "brief": "Brand & product\n\nAudience\n\nFilm idea\n\nPlatforms & duration\n\nBudget & deadline\n\nContact details",
+    "subject": "Project brief",
+    "copied": "Brief copied"
+  }
 }

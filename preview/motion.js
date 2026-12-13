@@ -8,6 +8,7 @@ function animateMark(art, source) {
   let dots = []
   let width, spacing, radius, frame, previous, resize
   let stopped = false
+  const dotScale = Number(getComputedStyle(art).getPropertyValue('--dot-size')) || 1
 
   function tick(time) {
     frame = 0
@@ -15,7 +16,7 @@ function animateMark(art, source) {
     previous = time
     const damping = Math.pow(0.72, step)
     context.clearRect(-padding, -padding, width + 2 * padding, width + 2 * padding)
-    const size = spacing * 0.55
+    const size = spacing * 0.55 * dotScale
     let moving = false
     for (const dot of dots) {
       const dx = dot.homeX - pointer.x
@@ -79,8 +80,8 @@ function animateMark(art, source) {
   }
   function move(event) {
     const bounds = art.getBoundingClientRect()
-    pointer.x = event.clientX - bounds.left
-    pointer.y = event.clientY - bounds.top
+    pointer.x = (event.clientX - bounds.left) * width / bounds.width
+    pointer.y = (event.clientY - bounds.top) * width / bounds.width
     schedule()
   }
   function reset() {
@@ -91,6 +92,7 @@ function animateMark(art, source) {
     if (stopped) return
     canvas.setAttribute('aria-hidden','true')
     art.append(canvas)
+    window.addEventListener('ape-theme',build)
     resize = new ResizeObserver(build)
     resize.observe(art)
     hero.onpointermove = hero.onpointerdown = move
@@ -103,6 +105,7 @@ function animateMark(art, source) {
   return () => {
     stopped = true
     cancelAnimationFrame(frame)
+    window.removeEventListener('ape-theme',build)
     resize?.disconnect()
     window.removeEventListener('scroll',reset)
   }
@@ -115,7 +118,7 @@ function studioMotion(logo,preview) {
   const reduced = matchMedia('(prefers-reduced-motion: reduce)').matches
   if (preview) root.style.scrollBehavior = 'auto'
   if (reduced) return
-  disposeMark = animateMark(document.querySelector('.art'),logo)
+  if (!document.documentElement.matches('.solid,.noMark')) disposeMark = animateMark(document.querySelector('.art'),logo)
   if (preview) return
   const observer = new IntersectionObserver(entries => {
     for (const entry of entries) {
