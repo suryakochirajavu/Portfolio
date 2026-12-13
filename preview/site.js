@@ -28,11 +28,8 @@ function draw(data,preview=false){
  q('.links button').onclick=async e=>{let t='Brand & product\n\nAudience\n\nFilm idea\n\nPlatforms & duration\n\nBudget & deadline\n\nContact details',el=e.currentTarget;try{await navigator.clipboard.writeText(t);el.textContent='Brief copied'}catch{prompt('Copy this brief',t)}}
  const clock=()=>q('time').textContent=new Date().toLocaleTimeString('en-GB',{hour:'2-digit',minute:'2-digit',timeZone:'Asia/Kolkata'})+' IST'
  clock();clearInterval(window.timer);window.timer=setInterval(clock,30000)
- if(preview)root.style.scrollBehavior='auto';if(!preview&&!matchMedia('(prefers-reduced-motion: reduce)').matches){
- const art=q('.art');q('.hero').onpointermove=e=>art.style.transform='translate('+(e.clientX/innerWidth-.5)*28+'px,'+(e.clientY/innerHeight-.5)*28+'px)'
- let obs=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.remove('pending');obs.unobserve(e.target)}}))
- document.querySelectorAll('.reveal').forEach(s=>{s.classList.add('pending');obs.observe(s)})
- }
+ studioMotion(b.logo === 'logo.svg' ? 'mark.svg' : logo, preview)
+
 }
 function usesGitMirror() {
   return location.hostname.endsWith('.chatgpt.site')

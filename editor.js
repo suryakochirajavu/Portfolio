@@ -162,7 +162,7 @@ async function asBase64(file) {
 
 async function collectFiles(content) {
   const files = new Map()
-  const template = ['index.html','site.js','style.css','publishing.js','logo.svg','mark.svg','velor.png']
+  const template = ['index.html','site.js','motion.js','Regular.woff','Medium.woff','DemiBold.woff','style.css','publishing.js','logo.svg','mark.svg','velor.png']
   for (const filename of template) {
     if (paths.has(filename)) continue
     const response = await fetch('preview/' + filename)
