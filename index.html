@@ -1,0 +1,19 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>APE Studio Editor</title><link rel="icon" href="preview/logo.svg">
+<style>
+*{box-sizing:border-box}body{margin:0;font:14px Arial,sans-serif;color:#19191c;letter-spacing:-.02em;background:#eef0f5}header,nav,.bar,footer{display:flex;align-items:center;gap:8px}header,footer{padding:14px 20px;background:white;border-bottom:1px solid #ddd}strong{font-size:18px;letter-spacing:-.05em;margin-right:auto}img{width:32px;border-radius:9px}button,a,input,textarea,select{font:inherit;border:none;border-radius:10px;padding:11px;background:#f1f3f8;color:inherit}a{color:#004aff;text-decoration:none}button,select{cursor:pointer}button:hover,a:hover{background:#dae4ff;color:#004aff}.blue{background:#004aff;color:white}main{display:grid;grid-template-columns:350px 1fr;height:calc(100dvh - 119px)}aside{background:white;padding:16px 22px;overflow:auto}select,input,textarea{display:block;width:100%;margin-top:6px;resize:vertical;border:1px solid #e3e5eb}select{margin:0;font-size:16px;font-weight:bold}input[type=color]{padding:3px;height:40px}input[type=checkbox]{display:inline;width:auto}label{display:block;margin:17px 0;color:#444}input,textarea{color:#151515}article{border-top:1px solid #ddd;padding:14px 0}.bar{margin:10px 0}.bar b{margin-right:auto}section{padding:16px;display:flex;flex-direction:column;align-items:center;min-width:0}iframe{border:0;background:white;width:100%;height:100%;border-radius:14px;box-shadow:0 6px 22px #152a4812}iframe.phone{max-width:390px}footer{height:52px;border-top:1px solid #ddd;font-size:13px}dialog{border:none;border-radius:20px;padding:25px;max-width:min(94vw,480px)}dialog::backdrop{background:#0007}p{line-height:1.55;color:#555}button:disabled{opacity:.45;cursor:default}#status{overflow:auto;max-height:45px}#file{display:none}h2{margin:4px 0}#fields img{width:90px;height:80px;object-fit:contain;background:#eee}#fields video{max-width:100%}nav{margin-bottom:12px}button[aria-pressed=true]{background:#181818;color:white}
+@media(max-width:800px){header{flex-wrap:wrap;padding:8px}main{display:flex;flex-direction:column-reverse;height:calc(100dvh - 150px)}section{height:40%;padding:5px}aside{height:60%}nav{display:none}button,a{padding:9px;font-size:12px}strong{font-size:15px}}
+</style>
+<header><img src="preview/logo.svg" alt=""><strong>APE / Editor</strong><button id="undo">Undo</button><button id="import">Import</button><input id="file" type="file" accept=".json"><button id="export">Export</button><button id="connect">Connect GitHub</button><button class="blue" id="publish">Publish</button></header>
+<main><aside><select aria-label="Section" id="section"></select><div id="fields"></div></aside><section><nav><button aria-pressed="true">Desktop</button><button aria-pressed="false">Mobile</button></nav><iframe title="Live preview" src="preview/?preview"></iframe></section></main>
+<footer><span id="status" role="status">Preview mode · Connect GitHub to save changes or export a draft.</span></footer>
+<dialog>
+  <h2>Connect APE to GitHub</h2>
+  <p>Publish changes to <b id="destination"></b>.</p>
+  <p>Select this repository when creating a fine-grained token and grant Contents read and write. Your token stays in this tab until you disconnect or close it.</p>
+  <p><a href="https://github.com/settings/personal-access-tokens/new" target="_blank" rel="noopener noreferrer">Create a GitHub token</a></p>
+  <label>Fine-grained access token<input id="token" type="password" autocomplete="off"></label>
+  <p id="error" role="alert"></p>
+  <div class="bar"><button id="cancel">Cancel</button><button id="load" class="blue">Connect</button></div>
+</dialog>
+<script src="preview/publishing.js"></script>
+<script src="editor.js"></script></html>

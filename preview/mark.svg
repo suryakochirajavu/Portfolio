@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="540" height="504" viewBox="358 356 540 504">
+  <title>APE App — Two Matching Rounded-Square Dots</title>
+  <desc>Royal blue background, white capital A without a crossbar, identical rounded-square dots inside the A and above to the right.</desc>
+  <path id="a-without-crossbar" d="M550 405 H693 L887 855 H783 L624 494 L471 855 H362 Z" fill="#FFFFFF"/>
+  <rect id="upper-right-dot" x="781" y="360" width="112" height="112" rx="28" fill="#FFFFFF"/>
+  <rect id="inside-a-dot" x="568" y="623" width="112" height="112" rx="28" fill="#FFFFFF"/>
+</svg>
