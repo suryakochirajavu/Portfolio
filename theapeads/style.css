@@ -36,3 +36,50 @@ header:before{content:'';position:fixed;inset:0 0 auto;height:calc(6vw + 76px);z
   .intro span{animation:enter .5s .32s both}
   @keyframes rise{from{transform:translateY(115%);opacity:0}}
 }
+
+html[data-theme=dark]{color-scheme:dark}
+[data-theme=dark] .meta,[data-theme=dark] p,[data-theme=dark] h1 span{color:#b5b6be}
+[data-theme=dark] .pill:not(.primary) b{color:#111}
+[data-theme=dark] .brand,[data-theme=dark] nav{background:#37383bbd}
+[data-theme=dark] .primary{color:#090b16}
+[data-theme=dark] footer p{color:white}
+.theme{padding:4px}
+.plain .hero{background:none}
+.noClock time,.noMark .art{display:none}
+.art{scale:var(--scale,1)}
+.solid .art{mask:none;background:var(--logo) center/contain no-repeat}
+#work{background:var(--work,#111)}
+footer{background:var(--footer,var(--blue))}
+footer .label:before{background:white}
+.projectActions{display:flex;align-items:center;gap:22px;margin-top:24px;flex-wrap:wrap}
+.view{border:1px solid #ffffff75;border-radius:32px;padding:13px 22px}
+.view:hover,.links a:hover,.links button:hover{background:white;color:#101114}
+.view span{margin-left:18px}
+.project .credit{font-size:15px;margin-top:16px}
+.poster img{cursor:zoom-in}
+.tiles .projects{display:grid;grid-template-columns:1fr 1fr;gap:4vw}
+.tiles .project{display:block;min-width:0}
+.tiles .poster{margin-bottom:20px}
+.tiles .poster>*{height:32vw}
+.tiles h3{font-size:4vw}
+.gallery{width:min(95vw,1160px);max-height:95dvh;padding:18px;background:#151518;color:white;border:none;border-radius:20px}
+.gallery::backdrop{background:#060609da;backdrop-filter:blur(15px)}
+.gallery .controls{display:flex;align-items:center;justify-content:space-between;gap:12px}
+.gallery button{background:#303037;border-radius:50%;width:44px;height:44px;font-size:23px}
+.gallery button:disabled{opacity:.3}
+.gallery figure{margin:10px auto;text-align:center}
+.gallery img,.gallery video{width:100%;height:60dvh;object-fit:contain}
+.gallery figcaption{margin-top:10px}
+body:has(dialog[open]){overflow:hidden}
+@media(max-width:800px){
+  .tiles .projects{display:block}.tiles .poster>*{height:auto}.tiles h3{font-size:42px}
+  nav{gap:5px}nav a{width:25px}.brand{max-width:39vw;overflow:hidden}
+  .brand img{width:24px}
+}
+@media(max-width:390px){nav a[aria-label=About]{display:none}}
+body,.word text{font-family:var(--typeface,Articulat),Arial,sans-serif}
+.clearScroll .reveal,.clearScroll .hero .copy,.clearScroll .hero .word{filter:none}
+.clearScroll header:before,.noLocation .meta span:nth-child(2),.noStatus .meta span:first-child{display:none}
+h1{font-size:calc(3.08vw * var(--heading-size,1))}
+.project img,.project video{border-radius:var(--radius,16px)}
+@media(max-width:800px){h1{font-size:calc(7.4vw * var(--heading-size,1))}}
